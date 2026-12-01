@@ -1,0 +1,989 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T13:55+00:00",
+ "sports": [
+  {
+   "key": "nba",
+   "name": "NBA",
+   "source": "odds_api",
+   "games": [
+    {
+     "id": "oa:968478b41b6e76e76d67c222a52b2506",
+     "home": "Cleveland Cavaliers",
+     "away": "Indiana Pacers",
+     "commence": "2026-12-02T00:10:00Z",
+     "spread": -3.0,
+     "total": 237.5,
+     "ml_home": -149,
+     "ml_away": 125,
+     "books": 8,
+     "spread_range": [
+      -3.5,
+      -2.5
+     ],
+     "best_home": {
+      "price": -144.0,
+      "book": "LowVig.ag"
+     },
+     "best_away": {
+      "price": 130.0,
+      "book": "FanDuel"
+     },
+     "open_spread": -3.0,
+     "open_total": 237.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.574,
+     "prob_away": 0.426
+    },
+    {
+     "id": "oa:3247d10b995acdf0f33dcc9a9a41b199",
+     "home": "Philadelphia 76ers",
+     "away": "Memphis Grizzlies",
+     "commence": "2026-12-02T00:10:00Z",
+     "spread": -5.5,
+     "total": 226.5,
+     "ml_home": -216,
+     "ml_away": 180,
+     "books": 8,
+     "spread_range": [
+      -5.5,
+      -5.0
+     ],
+     "best_home": {
+      "price": -205.0,
+      "book": "FanDuel"
+     },
+     "best_away": {
+      "price": 188.0,
+      "book": "LowVig.ag"
+     },
+     "open_spread": -5.5,
+     "open_total": 226.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.657,
+     "prob_away": 0.343
+    },
+    {
+     "id": "oa:9624072633d6831ccec878409de3e7f8",
+     "home": "Miami Heat",
+     "away": "Atlanta Hawks",
+     "commence": "2026-12-02T00:40:00Z",
+     "spread": -1.5,
+     "total": 235.5,
+     "ml_home": -124,
+     "ml_away": 105,
+     "books": 8,
+     "spread_range": [
+      -1.5,
+      -1.5
+     ],
+     "best_home": {
+      "price": -118.0,
+      "book": "FanDuel"
+     },
+     "best_away": {
+      "price": 107.0,
+      "book": "LowVig.ag"
+     },
+     "open_spread": -1.5,
+     "open_total": 235.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.532,
+     "prob_away": 0.468
+    },
+    {
+     "id": "oa:0afc051c7af2551d2155356da71536b6",
+     "home": "Chicago Bulls",
+     "away": "New York Knicks",
+     "commence": "2026-12-02T01:10:00Z",
+     "spread": 8.0,
+     "total": 222.0,
+     "ml_home": 259,
+     "ml_away": -317,
+     "books": 8,
+     "spread_range": [
+      7.5,
+      8.0
+     ],
+     "best_home": {
+      "price": 261.0,
+      "book": "DraftKings"
+     },
+     "best_away": {
+      "price": -312.0,
+      "book": "LowVig.ag"
+     },
+     "open_spread": 8.0,
+     "open_total": 222.0,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.268,
+     "prob_away": 0.732
+    },
+    {
+     "id": "oa:53f52d3ce935c2d20ea97b9fa1ee197d",
+     "home": "Houston Rockets",
+     "away": "Toronto Raptors",
+     "commence": "2026-12-02T01:40:00Z",
+     "spread": -6.0,
+     "total": 216.5,
+     "ml_home": -221,
+     "ml_away": 181,
+     "books": 8,
+     "spread_range": [
+      -6.5,
+      -5.5
+     ],
+     "best_home": {
+      "price": -209.0,
+      "book": "LowVig.ag"
+     },
+     "best_away": {
+      "price": 190.0,
+      "book": "BetRivers"
+     },
+     "open_spread": -6.0,
+     "open_total": 216.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.659,
+     "prob_away": 0.341
+    },
+    {
+     "id": "oa:2dbdfa1ac3e7b7800f68b2f5467dfe76",
+     "home": "Phoenix Suns",
+     "away": "Los Angeles Clippers",
+     "commence": "2026-12-02T02:10:00Z",
+     "spread": -6.5,
+     "total": 222.0,
+     "ml_home": -250,
+     "ml_away": 205,
+     "books": 8,
+     "spread_range": [
+      -6.5,
+      -6.5
+     ],
+     "best_home": {
+      "price": -240.0,
+      "book": "BetUS"
+     },
+     "best_away": {
+      "price": 210.0,
+      "book": "FanDuel"
+     },
+     "open_spread": -6.5,
+     "open_total": 222.0,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.685,
+     "prob_away": 0.315
+    },
+    {
+     "id": "oa:91ed2dba95756398ec7febd3bf857aab",
+     "home": "Golden State Warriors",
+     "away": "Utah Jazz",
+     "commence": "2026-12-02T03:10:00Z",
+     "spread": -4.0,
+     "total": 216.5,
+     "ml_home": -175,
+     "ml_away": 150,
+     "books": 8,
+     "spread_range": [
+      -4.5,
+      -4.0
+     ],
+     "best_home": {
+      "price": -168.0,
+      "book": "FanDuel"
+     },
+     "best_away": {
+      "price": 154.0,
+      "book": "LowVig.ag"
+     },
+     "open_spread": -4.0,
+     "open_total": 216.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.614,
+     "prob_away": 0.386
+    },
+    {
+     "id": "oa:88fb69b40d4a7179985fb13ef4952d2e",
+     "home": "Portland Trail Blazers",
+     "away": "Minnesota Timberwolves",
+     "commence": "2026-12-02T04:10:00Z",
+     "spread": -3.0,
+     "total": 216.0,
+     "ml_home": -141,
+     "ml_away": 120,
+     "books": 8,
+     "spread_range": [
+      -3.5,
+      -2.5
+     ],
+     "best_home": {
+      "price": -138.0,
+      "book": "LowVig.ag"
+     },
+     "best_away": {
+      "price": 130.0,
+      "book": "BetRivers"
+     },
+     "open_spread": -3.0,
+     "open_total": 216.0,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.563,
+     "prob_away": 0.437
+    }
+   ]
+  },
+  {
+   "key": "nhl",
+   "name": "NHL",
+   "source": "odds_api",
+   "games": [
+    {
+     "id": "oa:18f5021e317bfc92f99f41354a3004ae",
+     "home": "Detroit Red Wings",
+     "away": "Calgary Flames",
+     "commence": "2026-12-02T00:10:00Z",
+     "spread": -1.5,
+     "total": 5.5,
+     "ml_home": -154,
+     "ml_away": 134,
+     "books": 8,
+     "spread_range": [
+      -1.5,
+      -1.5
+     ],
+     "best_home": {
+      "price": -150.0,
+      "book": "BetUS"
+     },
+     "best_away": {
+      "price": 136.0,
+      "book": "DraftKings"
+     },
+     "open_spread": -1.5,
+     "open_total": 5.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.587,
+     "prob_away": 0.413
+    },
+    {
+     "id": "oa:8cc194f857794535b569d3138dbcb2fe",
+     "home": "New York Islanders",
+     "away": "Florida Panthers",
+     "commence": "2026-12-02T00:10:00Z",
+     "spread": 1.5,
+     "total": 5.5,
+     "ml_home": 114,
+     "ml_away": -134,
+     "books": 8,
+     "spread_range": [
+      1.5,
+      1.5
+     ],
+     "best_home": {
+      "price": 116.0,
+      "book": "BetOnline.ag"
+     },
+     "best_away": {
+      "price": -130.0,
+      "book": "BetUS"
+     },
+     "open_spread": 1.5,
+     "open_total": 5.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.449,
+     "prob_away": 0.551
+    },
+    {
+     "id": "oa:73f5b6d09294aee7eca8a4fa6e6d4edf",
+     "home": "Washington Capitals",
+     "away": "Vancouver Canucks",
+     "commence": "2026-12-02T00:10:00Z",
+     "spread": -1.5,
+     "total": 6.5,
+     "ml_home": -325,
+     "ml_away": 265,
+     "books": 8,
+     "spread_range": [
+      -2.5,
+      -1.5
+     ],
+     "best_home": {
+      "price": -320.0,
+      "book": "BetOnline.ag"
+     },
+     "best_away": {
+      "price": 275.0,
+      "book": "BetRivers"
+     },
+     "open_spread": -1.5,
+     "open_total": 6.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.736,
+     "prob_away": 0.264
+    },
+    {
+     "id": "oa:cc139bd079840111d83d62bc353b6f46",
+     "home": "New Jersey Devils",
+     "away": "San Jose Sharks",
+     "commence": "2026-12-02T00:40:00Z",
+     "spread": -1.5,
+     "total": 6.5,
+     "ml_home": -270,
+     "ml_away": 222,
+     "books": 8,
+     "spread_range": [
+      -1.5,
+      -1.5
+     ],
+     "best_home": {
+      "price": -265.0,
+      "book": "DraftKings"
+     },
+     "best_away": {
+      "price": 228.0,
+      "book": "BetOnline.ag"
+     },
+     "open_spread": -1.5,
+     "open_total": 6.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.701,
+     "prob_away": 0.299
+    },
+    {
+     "id": "oa:24951cb0c4ce9bbd312763a6c8752afe",
+     "home": "Boston Bruins",
+     "away": "Colorado Avalanche",
+     "commence": "2026-12-02T01:10:00Z",
+     "spread": 1.5,
+     "total": 6.0,
+     "ml_home": 105,
+     "ml_away": -125,
+     "books": 8,
+     "spread_range": [
+      1.5,
+      1.5
+     ],
+     "best_home": {
+      "price": 112.0,
+      "book": "BetRivers"
+     },
+     "best_away": {
+      "price": -118.0,
+      "book": "DraftKings"
+     },
+     "open_spread": 1.5,
+     "open_total": 6.0,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.468,
+     "prob_away": 0.532
+    },
+    {
+     "id": "oa:b2ab1be5c7d687498cac7c541dcc4d74",
+     "home": "Edmonton Oilers",
+     "away": "Buffalo Sabres",
+     "commence": "2026-12-02T01:10:00Z",
+     "spread": -1.5,
+     "total": 6.5,
+     "ml_home": -143,
+     "ml_away": 122,
+     "books": 8,
+     "spread_range": [
+      -1.5,
+      -1.5
+     ],
+     "best_home": {
+      "price": -142.0,
+      "book": "FanDuel"
+     },
+     "best_away": {
+      "price": 126.0,
+      "book": "LowVig.ag"
+     },
+     "open_spread": -1.5,
+     "open_total": 6.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.566,
+     "prob_away": 0.434
+    },
+    {
+     "id": "oa:f20ffee436df5e851cd1a97a25a087e4",
+     "home": "Seattle Kraken",
+     "away": "Dallas Stars",
+     "commence": "2026-12-02T02:50:00Z",
+     "spread": 1.5,
+     "total": 5.5,
+     "ml_home": 150,
+     "ml_away": -174,
+     "books": 8,
+     "spread_range": [
+      1.5,
+      1.5
+     ],
+     "best_home": {
+      "price": 155.0,
+      "book": "FanDuel"
+     },
+     "best_away": {
+      "price": -167.0,
+      "book": "BetRivers"
+     },
+     "open_spread": 1.5,
+     "open_total": 5.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.386,
+     "prob_away": 0.614
+    },
+    {
+     "id": "oa:d54abe02837015c791eca34685669b40",
+     "home": "Anaheim Ducks",
+     "away": "Minnesota Wild",
+     "commence": "2026-12-02T03:10:00Z",
+     "spread": 1.5,
+     "total": 6.5,
+     "ml_home": 134,
+     "ml_away": -158,
+     "books": 8,
+     "spread_range": [
+      1.5,
+      1.5
+     ],
+     "best_home": {
+      "price": 140.0,
+      "book": "BetRivers"
+     },
+     "best_away": {
+      "price": -155.0,
+      "book": "DraftKings"
+     },
+     "open_spread": 1.5,
+     "open_total": 6.5,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.411,
+     "prob_away": 0.589
+    },
+    {
+     "id": "oa:50ca2b6f2d713f0d49bced9241511f5c",
+     "home": "Los Angeles Kings",
+     "away": "Vegas Golden Knights",
+     "commence": "2026-12-02T03:10:00Z",
+     "spread": 1.5,
+     "total": 6.0,
+     "ml_home": 105,
+     "ml_away": -125,
+     "books": 8,
+     "spread_range": [
+      1.5,
+      1.5
+     ],
+     "best_home": {
+      "price": 110.0,
+      "book": "LowVig.ag"
+     },
+     "best_away": {
+      "price": -125.0,
+      "book": "DraftKings"
+     },
+     "open_spread": 1.5,
+     "open_total": 6.0,
+     "open_seen": "2026-12-01T13:55+00:00",
+     "move_spread": 0.0,
+     "move_total": 0.0,
+     "day_spread": null,
+     "day_total": null,
+     "prob_home": 0.468,
+     "prob_away": 0.532
+    }
+   ]
+  }
+ ],
+ "movers": [
+  {
+   "sport": "NFL",
+   "kind": "total",
+   "size": 4.5,
+   "id": "oa:b447fab53534af892f98a74eae26c1c6",
+   "home": "Cleveland Browns",
+   "away": "Cincinnati Bengals",
+   "commence": "2026-12-06T18:00:00Z",
+   "spread": 7.0,
+   "total": 43.0,
+   "ml_home": 280,
+   "ml_away": -350,
+   "books": 8,
+   "spread_range": [
+    7.0,
+    7.5
+   ],
+   "best_home": {
+    "price": 295.0,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "price": -350.0,
+    "book": "FanDuel"
+   },
+   "open_spread": 4.5,
+   "open_total": 47.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": 2.5,
+   "move_total": -4.5,
+   "day_spread": -1.5,
+   "day_total": 0.5,
+   "prob_home": 0.253,
+   "prob_away": 0.747
+  },
+  {
+   "sport": "NFL",
+   "kind": "total",
+   "size": 3.5,
+   "id": "oa:9a55467e1cd6310ae2af20d8154612e1",
+   "home": "Denver Broncos",
+   "away": "Miami Dolphins",
+   "commence": "2026-12-06T18:00:00Z",
+   "spread": -15.0,
+   "total": 36.0,
+   "ml_home": -1229,
+   "ml_away": 810,
+   "books": 8,
+   "spread_range": [
+    -15.5,
+    -14.5
+   ],
+   "best_home": {
+    "price": -1200.0,
+    "book": "LowVig.ag"
+   },
+   "best_away": {
+    "price": 900.0,
+    "book": "FanDuel"
+   },
+   "open_spread": -14.0,
+   "open_total": 39.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": -1.0,
+   "move_total": -3.5,
+   "day_spread": 0.5,
+   "day_total": -0.5,
+   "prob_home": 0.894,
+   "prob_away": 0.106
+  },
+  {
+   "sport": "NFL",
+   "kind": "spread",
+   "size": 3.5,
+   "id": "oa:4116dbff75ab7957b69c2152f204b74d",
+   "home": "New England Patriots",
+   "away": "Buffalo Bills",
+   "commence": "2026-12-06T21:25:00Z",
+   "spread": 10.0,
+   "total": 43.0,
+   "ml_home": 389,
+   "ml_away": -503,
+   "books": 8,
+   "spread_range": [
+    9.5,
+    10.0
+   ],
+   "best_home": {
+    "price": 430.0,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "price": -470.0,
+    "book": "BetOnline.ag"
+   },
+   "open_spread": 13.5,
+   "open_total": 44.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": -3.5,
+   "move_total": -1.5,
+   "day_spread": -0.5,
+   "day_total": 0.0,
+   "prob_home": 0.197,
+   "prob_away": 0.803
+  },
+  {
+   "sport": "College Football",
+   "kind": "total",
+   "size": 3.5,
+   "id": "oa:f88bd531ffad85e814601239984360c9",
+   "home": "Utah Utes",
+   "away": "Texas Tech Red Raiders",
+   "commence": "2026-12-05T01:00:00Z",
+   "spread": -2.5,
+   "total": 61.5,
+   "ml_home": -145,
+   "ml_away": 125,
+   "books": 7,
+   "spread_range": [
+    -3.0,
+    -2.5
+   ],
+   "best_home": {
+    "price": -142.0,
+    "book": "DraftKings"
+   },
+   "best_away": {
+    "price": 133.0,
+    "book": "BetRivers"
+   },
+   "open_spread": -2.5,
+   "open_total": 58.0,
+   "open_seen": "2026-11-27T12:59+00:00",
+   "move_spread": 0.0,
+   "move_total": 3.5,
+   "day_spread": 0.0,
+   "day_total": 0.0,
+   "prob_home": 0.571,
+   "prob_away": 0.429
+  },
+  {
+   "sport": "NFL",
+   "kind": "total",
+   "size": 3.0,
+   "id": "oa:0236f9aa68d65ea03bd1ca025b749c20",
+   "home": "Chicago Bears",
+   "away": "Jacksonville Jaguars",
+   "commence": "2026-12-06T18:00:00Z",
+   "spread": -3.5,
+   "total": 47.0,
+   "ml_home": -190,
+   "ml_away": 161,
+   "books": 8,
+   "spread_range": [
+    -3.5,
+    -3.5
+   ],
+   "best_home": {
+    "price": -188.0,
+    "book": "LowVig.ag"
+   },
+   "best_away": {
+    "price": 164.0,
+    "book": "LowVig.ag"
+   },
+   "open_spread": -3.0,
+   "open_total": 50.0,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": -0.5,
+   "move_total": -3.0,
+   "day_spread": 0.0,
+   "day_total": -2.0,
+   "prob_home": 0.631,
+   "prob_away": 0.369
+  },
+  {
+   "sport": "NBA",
+   "kind": "total",
+   "size": 3.0,
+   "id": "oa:c831f17ecf92e2899770e70dd077daad",
+   "home": "Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "commence": "2026-12-06T03:10:00Z",
+   "spread": -5.5,
+   "total": 223.5,
+   "ml_home": -217,
+   "ml_away": 180,
+   "books": 5,
+   "spread_range": [
+    -6.5,
+    -4.5
+   ],
+   "best_home": {
+    "price": -215.0,
+    "book": "FanDuel"
+   },
+   "best_away": {
+    "price": 185.0,
+    "book": "BetRivers"
+   },
+   "open_spread": -6.0,
+   "open_total": 226.5,
+   "open_seen": "2026-11-28T12:48+00:00",
+   "move_spread": 0.5,
+   "move_total": -3.0,
+   "day_spread": 1.0,
+   "day_total": -3.0,
+   "prob_home": 0.657,
+   "prob_away": 0.343
+  },
+  {
+   "sport": "NFL",
+   "kind": "spread",
+   "size": 2.5,
+   "id": "oa:b447fab53534af892f98a74eae26c1c6",
+   "home": "Cleveland Browns",
+   "away": "Cincinnati Bengals",
+   "commence": "2026-12-06T18:00:00Z",
+   "spread": 7.0,
+   "total": 43.0,
+   "ml_home": 280,
+   "ml_away": -350,
+   "books": 8,
+   "spread_range": [
+    7.0,
+    7.5
+   ],
+   "best_home": {
+    "price": 295.0,
+    "book": "BetRivers"
+   },
+   "best_away": {
+    "price": -350.0,
+    "book": "FanDuel"
+   },
+   "open_spread": 4.5,
+   "open_total": 47.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": 2.5,
+   "move_total": -4.5,
+   "day_spread": -1.5,
+   "day_total": 0.5,
+   "prob_home": 0.253,
+   "prob_away": 0.747
+  },
+  {
+   "sport": "NBA",
+   "kind": "spread",
+   "size": 2.5,
+   "id": "oa:660e53501179ad96e6e960f9b259529e",
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics",
+   "commence": "2026-12-06T00:40:00Z",
+   "spread": 2.5,
+   "total": 206.5,
+   "ml_home": 140,
+   "ml_away": -174,
+   "books": 5,
+   "spread_range": [
+    2.5,
+    4.5
+   ],
+   "best_home": {
+    "price": 146.0,
+    "book": "DraftKings"
+   },
+   "best_away": {
+    "price": -154.0,
+    "book": "FanDuel"
+   },
+   "open_spread": 5.0,
+   "open_total": 205.5,
+   "open_seen": "2026-11-28T12:48+00:00",
+   "move_spread": -2.5,
+   "move_total": 1.0,
+   "day_spread": -2.0,
+   "day_total": 0.0,
+   "prob_home": 0.396,
+   "prob_away": 0.604
+  },
+  {
+   "sport": "NFL",
+   "kind": "spread",
+   "size": 2.0,
+   "id": "oa:06e52a676b516186989e3b181a37c8a7",
+   "home": "Los Angeles Rams",
+   "away": "Kansas City Chiefs",
+   "commence": "2026-12-04T01:15:00Z",
+   "spread": 2.0,
+   "total": 43.5,
+   "ml_home": 113,
+   "ml_away": -136,
+   "books": 8,
+   "spread_range": [
+    2.0,
+    2.5
+   ],
+   "best_home": {
+    "price": 123.0,
+    "book": "BetOnline.ag"
+   },
+   "best_away": {
+    "price": -130.0,
+    "book": "DraftKings"
+   },
+   "open_spread": 0.0,
+   "open_total": 45.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": 2.0,
+   "move_total": -2.0,
+   "day_spread": 0.5,
+   "day_total": 0.0,
+   "prob_home": 0.449,
+   "prob_away": 0.551
+  },
+  {
+   "sport": "NFL",
+   "kind": "total",
+   "size": 2.0,
+   "id": "oa:06e52a676b516186989e3b181a37c8a7",
+   "home": "Los Angeles Rams",
+   "away": "Kansas City Chiefs",
+   "commence": "2026-12-04T01:15:00Z",
+   "spread": 2.0,
+   "total": 43.5,
+   "ml_home": 113,
+   "ml_away": -136,
+   "books": 8,
+   "spread_range": [
+    2.0,
+    2.5
+   ],
+   "best_home": {
+    "price": 123.0,
+    "book": "BetOnline.ag"
+   },
+   "best_away": {
+    "price": -130.0,
+    "book": "DraftKings"
+   },
+   "open_spread": 0.0,
+   "open_total": 45.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": 2.0,
+   "move_total": -2.0,
+   "day_spread": 0.5,
+   "day_total": 0.0,
+   "prob_home": 0.449,
+   "prob_away": 0.551
+  },
+  {
+   "sport": "NFL",
+   "kind": "spread",
+   "size": 2.0,
+   "id": "oa:c94419ba8fb818fc36a5b21b526aab75",
+   "home": "Atlanta Falcons",
+   "away": "Detroit Lions",
+   "commence": "2026-12-06T18:00:00Z",
+   "spread": 5.5,
+   "total": 52.5,
+   "ml_home": 206,
+   "ml_away": -250,
+   "books": 8,
+   "spread_range": [
+    4.5,
+    5.5
+   ],
+   "best_home": {
+    "price": 210.0,
+    "book": "BetUS"
+   },
+   "best_away": {
+    "price": -245.0,
+    "book": "FanDuel"
+   },
+   "open_spread": 3.5,
+   "open_total": 50.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": 2.0,
+   "move_total": 2.0,
+   "day_spread": 1.0,
+   "day_total": 1.0,
+   "prob_home": 0.314,
+   "prob_away": 0.686
+  },
+  {
+   "sport": "NFL",
+   "kind": "total",
+   "size": 2.0,
+   "id": "oa:c94419ba8fb818fc36a5b21b526aab75",
+   "home": "Atlanta Falcons",
+   "away": "Detroit Lions",
+   "commence": "2026-12-06T18:00:00Z",
+   "spread": 5.5,
+   "total": 52.5,
+   "ml_home": 206,
+   "ml_away": -250,
+   "books": 8,
+   "spread_range": [
+    4.5,
+    5.5
+   ],
+   "best_home": {
+    "price": 210.0,
+    "book": "BetUS"
+   },
+   "best_away": {
+    "price": -245.0,
+    "book": "FanDuel"
+   },
+   "open_spread": 3.5,
+   "open_total": 50.5,
+   "open_seen": "2026-11-25T13:04+00:00",
+   "move_spread": 2.0,
+   "move_total": 2.0,
+   "day_spread": 1.0,
+   "day_total": 1.0,
+   "prob_home": 0.314,
+   "prob_away": 0.686
+  }
+ ],
+ "sources": [
+  "odds_api"
+ ]
+}
