@@ -26,6 +26,33 @@
    "total": 6.0
   }
  },
+ "oa:04739240b7624d53dc2a21983d7f536b": {
+  "away": "Winnipeg Jets",
+  "commence": "2026-12-06T00:10:00Z",
+  "current": {
+   "ml_away": 138,
+   "ml_home": -161,
+   "spread": -1.5,
+   "total": 6.5
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": 138,
+    "ml_home": -161,
+    "spread": -1.5,
+    "total": 6.5
+   }
+  ],
+  "home": "Vegas Golden Knights",
+  "open": {
+   "ml_away": 138,
+   "ml_home": -161,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": -1.5,
+   "total": 6.5
+  }
+ },
  "oa:08840057371e7c21d1357486985e47c3": {
   "away": "San Jose Sharks",
   "commence": "2026-12-04T00:10:00Z",
@@ -80,20 +107,47 @@
    "total": 5.5
   }
  },
+ "oa:1b08f39f06abe1bee984e48e7724214d": {
+  "away": "Dallas Stars",
+  "commence": "2026-12-06T03:10:00Z",
+  "current": {
+   "ml_away": -340,
+   "ml_home": 270,
+   "spread": 1.5,
+   "total": 6.5
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": -340,
+    "ml_home": 270,
+    "spread": 1.5,
+    "total": 6.5
+   }
+  ],
+  "home": "Vancouver Canucks",
+  "open": {
+   "ml_away": -340,
+   "ml_home": 270,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": 1.5,
+   "total": 6.5
+  }
+ },
  "oa:218a62ec819ad6431dd5dc200d9159ff": {
   "away": "San Jose Sharks",
   "commence": "2026-12-05T00:10:00Z",
   "current": {
-   "ml_away": 146,
-   "ml_home": -173,
+   "ml_away": 136,
+   "ml_home": -160,
    "spread": -1.5,
    "total": 6.5
   },
   "history": [
    {
     "day": "2026-12-04",
-    "ml_away": 146,
-    "ml_home": -173,
+    "ml_away": 136,
+    "ml_home": -160,
     "spread": -1.5,
     "total": 6.5
    }
@@ -188,6 +242,60 @@
    "total": 6.0
   }
  },
+ "oa:445739ead4aa8b65c0b90c9f6d47b0c6": {
+  "away": "Philadelphia Flyers",
+  "commence": "2026-12-06T01:10:00Z",
+  "current": {
+   "ml_away": 192,
+   "ml_home": -226,
+   "spread": -1.5,
+   "total": 6.0
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": 192,
+    "ml_home": -226,
+    "spread": -1.5,
+    "total": 6.0
+   }
+  ],
+  "home": "Minnesota Wild",
+  "open": {
+   "ml_away": 192,
+   "ml_home": -226,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": -1.5,
+   "total": 6.0
+  }
+ },
+ "oa:4c584428a1d2fa3d88888188f308bf85": {
+  "away": "Utah Mammoth",
+  "commence": "2026-12-06T03:10:00Z",
+  "current": {
+   "ml_away": -105,
+   "ml_home": -111,
+   "spread": -1.5,
+   "total": 6.5
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": -105,
+    "ml_home": -111,
+    "spread": -1.5,
+    "total": 6.5
+   }
+  ],
+  "home": "Los Angeles Kings",
+  "open": {
+   "ml_away": -105,
+   "ml_home": -111,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": -1.5,
+   "total": 6.5
+  }
+ },
  "oa:50ca2b6f2d713f0d49bced9241511f5c": {
   "away": "Vegas Golden Knights",
   "commence": "2026-12-02T03:10:00Z",
@@ -215,20 +323,47 @@
    "total": 6.0
   }
  },
+ "oa:52ae2e941683c481406b9de58cd3baa3": {
+  "away": "Detroit Red Wings",
+  "commence": "2026-12-05T18:10:00Z",
+  "current": {
+   "ml_away": 146,
+   "ml_home": -173,
+   "spread": -1.5,
+   "total": 5.5
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": 146,
+    "ml_home": -173,
+    "spread": -1.5,
+    "total": 5.5
+   }
+  ],
+  "home": "Boston Bruins",
+  "open": {
+   "ml_away": 146,
+   "ml_home": -173,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": -1.5,
+   "total": 5.5
+  }
+ },
  "oa:5752b61ba32837f68f50dbf83aee464f": {
   "away": "Buffalo Sabres",
   "commence": "2026-12-05T02:10:00Z",
   "current": {
-   "ml_away": -205,
-   "ml_home": 170,
+   "ml_away": -190,
+   "ml_home": 160,
    "spread": 1.5,
    "total": 6.5
   },
   "history": [
    {
     "day": "2026-12-04",
-    "ml_away": -205,
-    "ml_home": 170,
+    "ml_away": -190,
+    "ml_home": 160,
     "spread": 1.5,
     "total": 6.5
    }
@@ -265,6 +400,114 @@
    "ml_away": -147,
    "ml_home": 127,
    "seen": "2026-12-03T15:42+00:00",
+   "spread": 1.5,
+   "total": 6.0
+  }
+ },
+ "oa:61e8f0aa571c9388ce40cbe7af43b54b": {
+  "away": "Toronto Maple Leafs",
+  "commence": "2026-12-06T00:10:00Z",
+  "current": {
+   "ml_away": 238,
+   "ml_home": -287,
+   "spread": -1.5,
+   "total": 6.5
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": 238,
+    "ml_home": -287,
+    "spread": -1.5,
+    "total": 6.5
+   }
+  ],
+  "home": "Carolina Hurricanes",
+  "open": {
+   "ml_away": 238,
+   "ml_home": -287,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": -1.5,
+   "total": 6.5
+  }
+ },
+ "oa:67ab241d8f91e2f712554f3b544ebd0b": {
+  "away": "Washington Capitals",
+  "commence": "2026-12-05T20:40:00Z",
+  "current": {
+   "ml_away": -155,
+   "ml_home": 132,
+   "spread": 1.5,
+   "total": 6.5
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": -155,
+    "ml_home": 132,
+    "spread": 1.5,
+    "total": 6.5
+   }
+  ],
+  "home": "Calgary Flames",
+  "open": {
+   "ml_away": -155,
+   "ml_home": 132,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": 1.5,
+   "total": 6.5
+  }
+ },
+ "oa:6c174497d0013941d3e252f8a10d9ddf": {
+  "away": "Columbus Blue Jackets",
+  "commence": "2026-12-05T19:10:00Z",
+  "current": {
+   "ml_away": 110,
+   "ml_home": -132,
+   "spread": -1.5,
+   "total": 6.0
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": 110,
+    "ml_home": -132,
+    "spread": -1.5,
+    "total": 6.0
+   }
+  ],
+  "home": "Nashville Predators",
+  "open": {
+   "ml_away": 110,
+   "ml_home": -132,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": -1.5,
+   "total": 6.0
+  }
+ },
+ "oa:6d3f9778321f30aca5cbf1682c7967f5": {
+  "away": "Colorado Avalanche",
+  "commence": "2026-12-06T00:10:00Z",
+  "current": {
+   "ml_away": -145,
+   "ml_home": 125,
+   "spread": 1.5,
+   "total": 6.0
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": -145,
+    "ml_home": 125,
+    "spread": 1.5,
+    "total": 6.0
+   }
+  ],
+  "home": "New York Rangers",
+  "open": {
+   "ml_away": -145,
+   "ml_home": 125,
+   "seen": "2026-12-04T20:19+00:00",
    "spread": 1.5,
    "total": 6.0
   }
@@ -319,6 +562,33 @@
    "ml_away": 260,
    "ml_home": -312,
    "seen": "2026-12-03T15:42+00:00",
+   "spread": -1.5,
+   "total": 6.0
+  }
+ },
+ "oa:7ddbb0a2ef1564cbfd54e9ce2e535aab": {
+  "away": "Florida Panthers",
+  "commence": "2026-12-05T18:10:00Z",
+  "current": {
+   "ml_away": -110,
+   "ml_home": -110,
+   "spread": -1.5,
+   "total": 6.0
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": -110,
+    "ml_home": -110,
+    "spread": -1.5,
+    "total": 6.0
+   }
+  ],
+  "home": "Montr\u00e9al Canadiens",
+  "open": {
+   "ml_away": -110,
+   "ml_home": -110,
+   "seen": "2026-12-04T20:19+00:00",
    "spread": -1.5,
    "total": 6.0
   }
@@ -485,6 +755,33 @@
    "total": 5.5
   }
  },
+ "oa:b1ae067c63404367702432053e877779": {
+  "away": "Tampa Bay Lightning",
+  "commence": "2026-12-06T00:00:00Z",
+  "current": {
+   "ml_away": 108,
+   "ml_home": -125,
+   "spread": -1.5,
+   "total": 6.0
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": 108,
+    "ml_home": -125,
+    "spread": -1.5,
+    "total": 6.0
+   }
+  ],
+  "home": "Ottawa Senators",
+  "open": {
+   "ml_away": 108,
+   "ml_home": -125,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": -1.5,
+   "total": 6.0
+  }
+ },
  "oa:b2ab1be5c7d687498cac7c541dcc4d74": {
   "away": "Buffalo Sabres",
   "commence": "2026-12-02T01:10:00Z",
@@ -570,16 +867,16 @@
   "away": "Chicago Blackhawks",
   "commence": "2026-12-05T01:10:00Z",
   "current": {
-   "ml_away": 225,
-   "ml_home": -275,
+   "ml_away": 230,
+   "ml_home": -285,
    "spread": -1.5,
    "total": 6.0
   },
   "history": [
    {
     "day": "2026-12-04",
-    "ml_away": 225,
-    "ml_home": -275,
+    "ml_away": 230,
+    "ml_home": -285,
     "spread": -1.5,
     "total": 6.0
    }
@@ -678,16 +975,16 @@
   "away": "Seattle Kraken",
   "commence": "2026-12-05T03:10:00Z",
   "current": {
-   "ml_away": 158,
-   "ml_home": -187,
+   "ml_away": 165,
+   "ml_home": -200,
    "spread": -1.5,
    "total": 6.5
   },
   "history": [
    {
     "day": "2026-12-04",
-    "ml_away": 158,
-    "ml_home": -187,
+    "ml_away": 165,
+    "ml_home": -200,
     "spread": -1.5,
     "total": 6.5
    }
@@ -698,6 +995,33 @@
    "ml_home": -187,
    "seen": "2026-12-04T07:31+00:00",
    "spread": -1.5,
+   "total": 6.5
+  }
+ },
+ "oa:e801bea2525f49ff468786f9e634ef23": {
+  "away": "New Jersey Devils",
+  "commence": "2026-12-05T20:10:00Z",
+  "current": {
+   "ml_away": -142,
+   "ml_home": 123,
+   "spread": 1.5,
+   "total": 6.5
+  },
+  "history": [
+   {
+    "day": "2026-12-04",
+    "ml_away": -142,
+    "ml_home": 123,
+    "spread": 1.5,
+    "total": 6.5
+   }
+  ],
+  "home": "Pittsburgh Penguins",
+  "open": {
+   "ml_away": -142,
+   "ml_home": 123,
+   "seen": "2026-12-04T20:19+00:00",
+   "spread": 1.5,
    "total": 6.5
   }
  },
