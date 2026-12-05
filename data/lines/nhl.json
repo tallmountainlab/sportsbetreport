@@ -30,7 +30,7 @@
   "away": "Winnipeg Jets",
   "commence": "2026-12-06T00:10:00Z",
   "current": {
-   "ml_away": 136,
+   "ml_away": 134,
    "ml_home": -160,
    "spread": -1.5,
    "total": 6.5
@@ -45,7 +45,7 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": 136,
+    "ml_away": 134,
     "ml_home": -160,
     "spread": -1.5,
     "total": 6.5
@@ -91,8 +91,8 @@
   "away": "Dallas Stars",
   "commence": "2026-12-06T03:10:00Z",
   "current": {
-   "ml_away": -375,
-   "ml_home": 295,
+   "ml_away": -360,
+   "ml_home": 287,
    "spread": 1.5,
    "total": 6.5
   },
@@ -106,8 +106,8 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": -375,
-    "ml_home": 295,
+    "ml_away": -360,
+    "ml_home": 287,
     "spread": 1.5,
     "total": 6.5
    }
@@ -179,16 +179,16 @@
   "away": "Nashville Predators",
   "commence": "2026-12-06T22:10:00Z",
   "current": {
-   "ml_away": 124,
-   "ml_home": -148,
+   "ml_away": 134,
+   "ml_home": -160,
    "spread": -1.5,
    "total": 6.5
   },
   "history": [
    {
     "day": "2026-12-05",
-    "ml_away": 124,
-    "ml_home": -148,
+    "ml_away": 134,
+    "ml_home": -160,
     "spread": -1.5,
     "total": 6.5
    }
@@ -233,8 +233,8 @@
   "away": "Philadelphia Flyers",
   "commence": "2026-12-06T01:10:00Z",
   "current": {
-   "ml_away": 183,
-   "ml_home": -218,
+   "ml_away": 165,
+   "ml_home": -198,
    "spread": -1.5,
    "total": 6.0
   },
@@ -248,8 +248,8 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": 183,
-    "ml_home": -218,
+    "ml_away": 165,
+    "ml_home": -198,
     "spread": -1.5,
     "total": 6.0
    }
@@ -267,7 +267,7 @@
   "away": "Utah Mammoth",
   "commence": "2026-12-06T03:10:00Z",
   "current": {
-   "ml_away": -105,
+   "ml_away": -106,
    "ml_home": -113,
    "spread": -1.5,
    "total": 6.5
@@ -282,7 +282,7 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": -105,
+    "ml_away": -106,
     "ml_home": -113,
     "spread": -1.5,
     "total": 6.5
@@ -416,8 +416,8 @@
   "away": "Toronto Maple Leafs",
   "commence": "2026-12-06T00:10:00Z",
   "current": {
-   "ml_away": 230,
-   "ml_home": -285,
+   "ml_away": 225,
+   "ml_home": -270,
    "spread": -1.5,
    "total": 6.5
   },
@@ -431,8 +431,8 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": 230,
-    "ml_home": -285,
+    "ml_away": 225,
+    "ml_home": -270,
     "spread": -1.5,
     "total": 6.5
    }
@@ -518,8 +518,8 @@
   "away": "Colorado Avalanche",
   "commence": "2026-12-06T00:10:00Z",
   "current": {
-   "ml_away": -143,
-   "ml_home": 125,
+   "ml_away": -145,
+   "ml_home": 126,
    "spread": 1.5,
    "total": 6.0
   },
@@ -533,8 +533,8 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": -143,
-    "ml_home": 125,
+    "ml_away": -145,
+    "ml_home": 126,
     "spread": 1.5,
     "total": 6.0
    }
@@ -748,8 +748,8 @@
   "away": "Tampa Bay Lightning",
   "commence": "2026-12-06T00:00:00Z",
   "current": {
-   "ml_away": 110,
-   "ml_home": -125,
+   "ml_away": 133,
+   "ml_home": -154,
    "spread": -1.5,
    "total": 5.5
   },
@@ -763,8 +763,8 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": 110,
-    "ml_home": -125,
+    "ml_away": 133,
+    "ml_home": -154,
     "spread": -1.5,
     "total": 5.5
    }
@@ -809,16 +809,16 @@
   "away": "San Jose Sharks",
   "commence": "2026-12-06T20:10:00Z",
   "current": {
-   "ml_away": 114,
-   "ml_home": -135,
+   "ml_away": 116,
+   "ml_home": -137,
    "spread": -1.5,
    "total": 6.5
   },
   "history": [
    {
     "day": "2026-12-05",
-    "ml_away": 114,
-    "ml_home": -135,
+    "ml_away": 116,
+    "ml_home": -137,
     "spread": -1.5,
     "total": 6.5
    }
@@ -890,16 +890,16 @@
   "away": "Buffalo Sabres",
   "commence": "2026-12-07T01:10:00Z",
   "current": {
-   "ml_away": -140,
-   "ml_home": 123,
+   "ml_away": -141,
+   "ml_home": 122,
    "spread": 1.5,
    "total": 6.5
   },
   "history": [
    {
     "day": "2026-12-05",
-    "ml_away": -140,
-    "ml_home": 123,
+    "ml_away": -141,
+    "ml_home": 122,
     "spread": 1.5,
     "total": 6.5
    }
@@ -974,7 +974,7 @@
    "ml_away": 100,
    "ml_home": -120,
    "spread": -1.5,
-   "total": 5.5
+   "total": 6.5
   },
   "history": [
    {
@@ -982,7 +982,7 @@
     "ml_away": 100,
     "ml_home": -120,
     "spread": -1.5,
-    "total": 5.5
+    "total": 6.5
    }
   ],
   "home": "Montr\u00e9al Canadiens",
@@ -998,8 +998,8 @@
   "away": "New Jersey Devils",
   "commence": "2026-12-05T20:10:00Z",
   "current": {
-   "ml_away": -146,
-   "ml_home": 125,
+   "ml_away": -125,
+   "ml_home": 106,
    "spread": 1.5,
    "total": 6.5
   },
@@ -1013,8 +1013,8 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": -146,
-    "ml_home": 125,
+    "ml_away": -125,
+    "ml_home": 106,
     "spread": 1.5,
     "total": 6.5
    }
@@ -1059,16 +1059,16 @@
   "away": "Edmonton Oilers",
   "commence": "2026-12-07T00:10:00Z",
   "current": {
-   "ml_away": -200,
-   "ml_home": 175,
+   "ml_away": -205,
+   "ml_home": 178,
    "spread": 1.5,
    "total": 6.5
   },
   "history": [
    {
     "day": "2026-12-05",
-    "ml_away": -200,
-    "ml_home": 175,
+    "ml_away": -205,
+    "ml_home": 178,
     "spread": 1.5,
     "total": 6.5
    }

@@ -4,9 +4,9 @@
   "commence": "2026-12-05T21:00:00Z",
   "current": {
    "ml_away": 270,
-   "ml_home": -340,
-   "spread": -8.5,
-   "total": 43.5
+   "ml_home": -330,
+   "spread": -8.0,
+   "total": 44.0
   },
   "history": [
    {
@@ -61,9 +61,9 @@
    {
     "day": "2026-12-05",
     "ml_away": 270,
-    "ml_home": -340,
-    "spread": -8.5,
-    "total": 43.5
+    "ml_home": -330,
+    "spread": -8.0,
+    "total": 44.0
    }
   ],
   "home": "Georgia Bulldogs",
@@ -79,7 +79,7 @@
   "away": "North Texas Mean Green",
   "commence": "2026-12-06T01:00:00Z",
   "current": {
-   "ml_away": 170,
+   "ml_away": 167,
    "ml_home": -200,
    "spread": -4.5,
    "total": 57.5
@@ -129,7 +129,7 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": 170,
+    "ml_away": 167,
     "ml_home": -200,
     "spread": -4.5,
     "total": 57.5
@@ -376,8 +376,8 @@
   "away": "UCLA Bruins",
   "commence": "2026-12-06T01:00:00Z",
   "current": {
-   "ml_away": 482,
-   "ml_home": -660,
+   "ml_away": 488,
+   "ml_home": -670,
    "spread": -14.0,
    "total": 40.0
   },
@@ -426,8 +426,8 @@
    },
    {
     "day": "2026-12-05",
-    "ml_away": 482,
-    "ml_home": -660,
+    "ml_away": 488,
+    "ml_home": -670,
     "spread": -14.0,
     "total": 40.0
    }
@@ -690,7 +690,7 @@
    "ml_away": -105,
    "ml_home": -114,
    "spread": -0.5,
-   "total": 39.0
+   "total": 38.0
   },
   "history": [
    {
@@ -740,7 +740,7 @@
     "ml_away": -105,
     "ml_home": -114,
     "spread": -0.5,
-    "total": 39.0
+    "total": 38.0
    }
   ],
   "home": "Army Black Knights",
