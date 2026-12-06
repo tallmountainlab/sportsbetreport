@@ -2,7 +2,7 @@ name: Daily odds report
 
 on:
   schedule:
-    - cron: "0 12 * * *"   # every day at 12:00 UTC = 7 AM ET (8 AM during daylight time)
+    - cron: "17 11 * * *"  # every day at 11:17 UTC = 6:17 AM ET. Off the hour on purpose: GitHub delays top-of-hour schedules, often by hours.
   workflow_dispatch:        # lets you run it by hand from the Actions tab
 
 permissions:
