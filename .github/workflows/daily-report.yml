@@ -2,7 +2,12 @@ name: Daily odds report
 
 on:
   schedule:
-    - cron: "17 11 * * *"  # every day at 11:17 UTC = 6:17 AM ET. Off the hour on purpose: GitHub delays top-of-hour schedules, often by hours.
+    # Off the hour on purpose: GitHub delays top-of-hour schedules, often by hours,
+    # and sometimes drops them. The later two are backups; they stop right away
+    # (no Odds API credits used) if today's report is already out.
+    - cron: "17 11 * * *"  # 6:17 AM ET
+    - cron: "23 14 * * *"  # 9:23 AM ET backup
+    - cron: "37 17 * * *"  # 12:37 PM ET backup
   workflow_dispatch:        # lets you run it by hand from the Actions tab
 
 permissions:
@@ -17,20 +22,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Skip if today's report is already out (scheduled runs only)
+        id: check
+        run: |
+          today=$(TZ=America/New_York date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "data/reports/$today.json" ]; then
+            echo "Report for $today already published; nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - name: Fetch lines and write today's report
+        if: steps.check.outputs.skip != 'true'
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python3 fetch_odds.py
       - name: Collect league highlight videos
+        if: steps.check.outputs.skip != 'true'
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: python3 scripts/fetch_highlights.py
       - name: Build the site
+        if: steps.check.outputs.skip != 'true'
         run: python3 build.py
       - name: Publish
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "sportsbetreport-bot"
           git config user.email "actions@users.noreply.github.com"
