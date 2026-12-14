@@ -1,55 +1,7 @@
 {
  "source": "cloudflare",
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "days": [
-  {
-   "date": "2026-11-06",
-   "page_views": 104,
-   "requests": 1734,
-   "unique_visitors": 68
-  },
-  {
-   "date": "2026-11-07",
-   "page_views": 128,
-   "requests": 1167,
-   "unique_visitors": 72
-  },
-  {
-   "date": "2026-11-08",
-   "page_views": 96,
-   "requests": 1706,
-   "unique_visitors": 116
-  },
-  {
-   "date": "2026-11-09",
-   "page_views": 78,
-   "requests": 2024,
-   "unique_visitors": 54
-  },
-  {
-   "date": "2026-11-10",
-   "page_views": 152,
-   "requests": 633,
-   "unique_visitors": 125
-  },
-  {
-   "date": "2026-11-11",
-   "page_views": 62,
-   "requests": 326,
-   "unique_visitors": 77
-  },
-  {
-   "date": "2026-11-12",
-   "page_views": 97,
-   "requests": 463,
-   "unique_visitors": 87
-  },
-  {
-   "date": "2026-11-13",
-   "page_views": 54,
-   "requests": 451,
-   "unique_visitors": 101
-  },
   {
    "date": "2026-11-14",
    "page_views": 78,
@@ -184,9 +136,57 @@
   },
   {
    "date": "2026-12-06",
-   "page_views": 225,
-   "requests": 310,
-   "unique_visitors": 47
+   "page_views": 305,
+   "requests": 602,
+   "unique_visitors": 112
+  },
+  {
+   "date": "2026-12-07",
+   "page_views": 61,
+   "requests": 249,
+   "unique_visitors": 96
+  },
+  {
+   "date": "2026-12-08",
+   "page_views": 158,
+   "requests": 550,
+   "unique_visitors": 132
+  },
+  {
+   "date": "2026-12-09",
+   "page_views": 97,
+   "requests": 158,
+   "unique_visitors": 84
+  },
+  {
+   "date": "2026-12-10",
+   "page_views": 157,
+   "requests": 261,
+   "unique_visitors": 135
+  },
+  {
+   "date": "2026-12-11",
+   "page_views": 154,
+   "requests": 859,
+   "unique_visitors": 101
+  },
+  {
+   "date": "2026-12-12",
+   "page_views": 100,
+   "requests": 827,
+   "unique_visitors": 71
+  },
+  {
+   "date": "2026-12-13",
+   "page_views": 103,
+   "requests": 817,
+   "unique_visitors": 132
+  },
+  {
+   "date": "2026-12-14",
+   "page_views": 0,
+   "requests": 1,
+   "unique_visitors": 1
   }
  ]
 }
