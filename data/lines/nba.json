@@ -557,6 +557,33 @@
    "total": 221.5
   }
  },
+ "oa:bade1318616ed803656414ff90a37fb5": {
+  "away": "Denver Nuggets",
+  "commence": "2026-12-16T04:10:00Z",
+  "current": {
+   "ml_away": -125,
+   "ml_home": 106,
+   "spread": 1.5,
+   "total": 232.0
+  },
+  "history": [
+   {
+    "day": "2026-12-15",
+    "ml_away": -125,
+    "ml_home": 106,
+    "spread": 1.5,
+    "total": 232.0
+   }
+  ],
+  "home": "Portland Trail Blazers",
+  "open": {
+   "ml_away": -125,
+   "ml_home": 106,
+   "seen": "2026-12-15T08:39+00:00",
+   "spread": 1.5,
+   "total": 232.0
+  }
+ },
  "oa:c1a10c3775ac149135effcb2e95d48e8": {
   "away": "Milwaukee Bucks",
   "commence": "2026-12-15T01:10:00Z",
@@ -809,47 +836,6 @@
    "total": 218.0
   }
  },
- "oa:dbacd94b21acb42d8ed42a76ed0f7a73": {
-  "away": "San Antonio Spurs",
-  "commence": "2026-12-12T01:10:00Z",
-  "current": {
-   "ml_away": -134,
-   "ml_home": 115,
-   "spread": 2.0,
-   "total": 213.0
-  },
-  "history": [
-   {
-    "day": "2026-12-09",
-    "ml_away": -145,
-    "ml_home": 120,
-    "spread": 2.5,
-    "total": 211.0
-   },
-   {
-    "day": "2026-12-10",
-    "ml_away": -150,
-    "ml_home": 124,
-    "spread": 2.5,
-    "total": 211.5
-   },
-   {
-    "day": "2026-12-11",
-    "ml_away": -134,
-    "ml_home": 115,
-    "spread": 2.0,
-    "total": 213.0
-   }
-  ],
-  "home": "Boston Celtics",
-  "open": {
-   "ml_away": -145,
-   "ml_home": 120,
-   "seen": "2026-12-09T15:41+00:00",
-   "spread": 2.5,
-   "total": 211.0
-  }
- },
  "oa:dfd908bad3a3bfcae9e08bf128273b18": {
   "away": "Philadelphia 76ers",
   "commence": "2026-12-25T22:00:00Z",
@@ -938,6 +924,33 @@
    "seen": "2026-11-04T06:29+00:00",
    "spread": -1.0,
    "total": 234.0
+  }
+ },
+ "oa:e57194a2289b9f9bbc6466242a468a0b": {
+  "away": "San Antonio Spurs",
+  "commence": "2026-12-16T01:11:00Z",
+  "current": {
+   "ml_away": -192,
+   "ml_home": 160,
+   "spread": 4.5,
+   "total": 225.5
+  },
+  "history": [
+   {
+    "day": "2026-12-15",
+    "ml_away": -192,
+    "ml_home": 160,
+    "spread": 4.5,
+    "total": 225.5
+   }
+  ],
+  "home": "Cleveland Cavaliers",
+  "open": {
+   "ml_away": -192,
+   "ml_home": 160,
+   "seen": "2026-12-15T08:39+00:00",
+   "spread": 4.5,
+   "total": 225.5
   }
  },
  "oa:e7d2881a1bd0c61f732933569147c0e1": {
