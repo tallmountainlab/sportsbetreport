@@ -350,6 +350,33 @@
    "total": 213.5
   }
  },
+ "oa:6fd275fee7cbf5509870e05b57267375": {
+  "away": "Portland Trail Blazers",
+  "commence": "2026-12-19T23:10:00Z",
+  "current": {
+   "ml_away": -180,
+   "ml_home": 152,
+   "spread": 4.5,
+   "total": 212.0
+  },
+  "history": [
+   {
+    "day": "2026-12-19",
+    "ml_away": -180,
+    "ml_home": 152,
+    "spread": 4.5,
+    "total": 212.0
+   }
+  ],
+  "home": "Charlotte Hornets",
+  "open": {
+   "ml_away": -180,
+   "ml_home": 152,
+   "seen": "2026-12-19T15:42+00:00",
+   "spread": 4.5,
+   "total": 212.0
+  }
+ },
  "oa:70168519507adc9713c8efb4db3d0947": {
   "away": "New York Knicks",
   "commence": "2026-12-17T01:10:00Z",
@@ -521,6 +548,33 @@
    "total": 234.5
   }
  },
+ "oa:8da3d43eeaf0f9bfd42607bad6dd5899": {
+  "away": "Los Angeles Lakers",
+  "commence": "2026-12-20T02:10:00Z",
+  "current": {
+   "ml_away": 170,
+   "ml_home": -205,
+   "spread": -5.5,
+   "total": 233.5
+  },
+  "history": [
+   {
+    "day": "2026-12-19",
+    "ml_away": 170,
+    "ml_home": -205,
+    "spread": -5.5,
+    "total": 233.5
+   }
+  ],
+  "home": "Denver Nuggets",
+  "open": {
+   "ml_away": 170,
+   "ml_home": -205,
+   "seen": "2026-12-19T15:42+00:00",
+   "spread": -5.5,
+   "total": 233.5
+  }
+ },
  "oa:99a611bb567a29c81d1817f281674209": {
   "away": "Cleveland Cavaliers",
   "commence": "2026-12-19T00:40:00Z",
@@ -690,33 +744,6 @@
    "seen": "2026-12-16T05:01+00:00",
    "spread": -1.5,
    "total": 233.0
-  }
- },
- "oa:bade1318616ed803656414ff90a37fb5": {
-  "away": "Denver Nuggets",
-  "commence": "2026-12-16T04:10:00Z",
-  "current": {
-   "ml_away": -125,
-   "ml_home": 106,
-   "spread": 1.5,
-   "total": 232.0
-  },
-  "history": [
-   {
-    "day": "2026-12-15",
-    "ml_away": -125,
-    "ml_home": 106,
-    "spread": 1.5,
-    "total": 232.0
-   }
-  ],
-  "home": "Portland Trail Blazers",
-  "open": {
-   "ml_away": -125,
-   "ml_home": 106,
-   "seen": "2026-12-15T08:39+00:00",
-   "spread": 1.5,
-   "total": 232.0
   }
  },
  "oa:bbac99a30df5c40cf51a325fe9bc2847": {
@@ -980,33 +1007,6 @@
    "total": 234.0
   }
  },
- "oa:e57194a2289b9f9bbc6466242a468a0b": {
-  "away": "San Antonio Spurs",
-  "commence": "2026-12-16T01:11:00Z",
-  "current": {
-   "ml_away": -192,
-   "ml_home": 160,
-   "spread": 4.5,
-   "total": 225.5
-  },
-  "history": [
-   {
-    "day": "2026-12-15",
-    "ml_away": -192,
-    "ml_home": 160,
-    "spread": 4.5,
-    "total": 225.5
-   }
-  ],
-  "home": "Cleveland Cavaliers",
-  "open": {
-   "ml_away": -192,
-   "ml_home": 160,
-   "seen": "2026-12-15T08:39+00:00",
-   "spread": 4.5,
-   "total": 225.5
-  }
- },
  "oa:e70266663a38061d0040939fdb73dfbf": {
   "away": "Portland Trail Blazers",
   "commence": "2026-12-18T00:10:00Z",
@@ -1061,6 +1061,33 @@
    "total": 236.5
   }
  },
+ "oa:eb144fd68b70fe42e639abfb73c195cd": {
+  "away": "Orlando Magic",
+  "commence": "2026-12-20T00:10:00Z",
+  "current": {
+   "ml_away": 155,
+   "ml_home": -184,
+   "spread": -4.5,
+   "total": 215.5
+  },
+  "history": [
+   {
+    "day": "2026-12-19",
+    "ml_away": 155,
+    "ml_home": -184,
+    "spread": -4.5,
+    "total": 215.5
+   }
+  ],
+  "home": "Atlanta Hawks",
+  "open": {
+   "ml_away": 155,
+   "ml_home": -184,
+   "seen": "2026-12-19T15:42+00:00",
+   "spread": -4.5,
+   "total": 215.5
+  }
+ },
  "oa:ec59d150632cfc9bad431464a3499e16": {
   "away": "Sacramento Kings",
   "commence": "2026-12-19T01:10:00Z",
@@ -1086,6 +1113,33 @@
    "seen": "2026-12-18T15:41+00:00",
    "spread": -8.5,
    "total": 232.5
+  }
+ },
+ "oa:eda6e3b9d9b1bbf5672382761b9196bf": {
+  "away": "Chicago Bulls",
+  "commence": "2026-12-20T01:10:00Z",
+  "current": {
+   "ml_away": 195,
+   "ml_home": -232,
+   "spread": -6.0,
+   "total": 227.5
+  },
+  "history": [
+   {
+    "day": "2026-12-19",
+    "ml_away": 195,
+    "ml_home": -232,
+    "spread": -6.0,
+    "total": 227.5
+   }
+  ],
+  "home": "Dallas Mavericks",
+  "open": {
+   "ml_away": 195,
+   "ml_home": -232,
+   "seen": "2026-12-19T15:42+00:00",
+   "spread": -6.0,
+   "total": 227.5
   }
  },
  "oa:f8d1f260b9ff6b176b16106428da0105": {
